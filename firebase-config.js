@@ -1,0 +1,9 @@
+window.FIREBASE_CONFIG={
+  apiKey:"AIzaSyBnoaK2vWL_cdaWXPL4LDTG5SaCqfMr40A",
+  authDomain:"wrkout-maxing.firebaseapp.com",
+  projectId:"wrkout-maxing",
+  storageBucket:"wrkout-maxing.firebasestorage.app",
+  messagingSenderId:"764181674927",
+  appId:"1:764181674927:web:2fd4f2aabe022f17330d5a",
+  measurementId:"G-TK68W1CZPW"
+};
